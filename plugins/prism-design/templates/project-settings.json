@@ -3,7 +3,7 @@
     "sdlc-internal": {
       "source": {
         "source": "github",
-        "repo": "nang881234/Workflow-SDLC-",
+        "repo": "nang881234/Workflow-SDLC",
         "ref": "main"
       },
       "autoUpdate": true
