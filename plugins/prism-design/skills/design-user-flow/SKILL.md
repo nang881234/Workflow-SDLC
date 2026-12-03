@@ -29,6 +29,7 @@ flowchart TD
   q -- Không --> e1[/Thông báo thiếu điểm/]
   b --> ok([Đổi thành công])
   b --> e2[/Lỗi mạng, cho thử lại/]
+  b --> c1([Huỷ, về màn Chọn phần thưởng])
 ```
 
 Hình chữ nhật là màn hoặc thao tác. Hình thoi là quyết định. Hình bình hành là thông báo hoặc lỗi. Hình bo tròn là điểm vào hoặc kết thúc.

@@ -19,3 +19,4 @@ steps:
   handoff:    { status: not_started, approved_by: "", date: "" }
 
 # status hợp lệ: not_started, in_progress, needs_review, approved, skipped
+# Khi trình duyệt, đổi bước sang needs_review. Hook đo năng suất dùng mốc này để tính giờ chờ duyệt.

@@ -30,3 +30,11 @@ Kết quả bước 6 quay về bước 3 hoặc bước 5, không quay về bư
 `ops-portal`, `dashboard`, `web-enterprise`, `web-landing`, `ecommerce-web`, `loyalty-app`, `enterprise-app`.
 
 Mỗi profile quy định research focus, luật flow, luật wireframe, luật UI, ngưỡng usability test, mục handoff thêm, mức accessibility và điều kiện đóng phase.
+
+## Phạm vi của script kiểm
+
+Hiện có script cho bước 3 (`check-flow.mjs`) và bước 4 (`check-lofi.mjs`). Các bước còn lại chưa có script, lớp "máy kiểm" ở đó do `/prism-design:gate` và agent `design-reviewer` thực hiện theo `templates/gates.md`.
+
+## Đo năng suất
+
+Hook trong `hooks/hooks.json` ghi lượt dùng skill, giờ làm và mốc đổi trạng thái bước vào `docs/sdlc/.metrics/`, rồi đẩy lên dashboard Seshat sau mỗi phiên. Cài đặt và cách tính ở `templates/METRICS.md`.

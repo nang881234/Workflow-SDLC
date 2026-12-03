@@ -14,6 +14,7 @@ flow_rules:
   - mô tả vòng đời thành viên từ đăng ký, tích, đổi, lên hạng, hết hạn
   - khai báo deeplink và điểm vào từ thông báo
   - tách flow lần đầu và flow người dùng quay lại
+extra_states: [Chưa đăng nhập]
 wireframe_rules:
   - tuân thủ safe area, touch target tối thiểu 44pt iOS và 48dp Android
   - mọi màn có trạng thái chưa đăng nhập, chưa có dữ liệu, lỗi mạng

@@ -9,7 +9,7 @@ Plugin gắn với máy và quyền truy cập git, không gắn với tài kho�
 ## Cách một repo dự án tự bật plugin cho mọi người
 
 Commit file `.claude/settings.json` vào repo dự án, nội dung lấy từ `project-settings.json`
-trong thư mục này, thay `url` bằng địa chỉ repo marketplace thật.
+trong thư mục này. Mẫu đã trỏ tới `nang881234/Workflow-SDLC-`; nếu chuyển marketplace sang repo khác, sửa `source` cho khớp.
 
 Hai khoá quan trọng:
 
@@ -34,7 +34,7 @@ Nếu sau này tách plugin ra repo riêng, thành viên sẽ phải chạy thê
 ## Cách sinh file settings thay vì gõ tay
 
 ```bash
-claude plugin marketplace add <url-repo-marketplace> --scope project
+claude plugin marketplace add nang881234/Workflow-SDLC- --scope project
 claude plugin install prism-design@sdlc-internal --scope project
 git add .claude/settings.json && git commit
 ```

@@ -14,6 +14,7 @@ flow_rules:
   - vẽ cả happy path và toàn bộ error path, OPS sống bằng error path
   - mỗi flow ghi rõ role và permission được phép thực hiện
   - mọi hành động phá huỷ dữ liệu phải có bước xác nhận và đường hoàn tác
+extra_states: [Partial permission]
 wireframe_rules:
   - ưu tiên mật độ cao, bảng là layout chính, hạn chế khoảng trắng trang trí
   - mọi màn danh sách cần empty state, loading, error, partial permission

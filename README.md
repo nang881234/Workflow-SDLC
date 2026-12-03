@@ -1,6 +1,7 @@
-# sdlc-internal
+# sdlc-internal (repo `Workflow-SDLC-`)
 
 Marketplace nội bộ chứa các plugin chuẩn hoá quy trình AI SDLC theo framework PRISM.
+Tên marketplace là `sdlc-internal` (khai báo trong `.claude-plugin/marketplace.json`), repo GitHub là `nang881234/Workflow-SDLC-`.
 Mỗi plugin đóng gói một phase. Repo này không gắn với dự án cụ thể nào.
 
 Plugin hiện có:
@@ -13,7 +14,7 @@ Plugin hiện có:
 
 ```bash
 # một lần cho mỗi máy
-claude plugin marketplace add <org>/sdlc-internal
+claude plugin marketplace add nang881234/Workflow-SDLC-
 
 # trong thư mục repo dự án
 claude plugin install prism-design@sdlc-internal --scope project
@@ -22,7 +23,7 @@ claude plugin install prism-design@sdlc-internal --scope project
 Hoặc trong phiên Claude Code:
 
 ```
-/plugin marketplace add <org>/sdlc-internal
+/plugin marketplace add nang881234/Workflow-SDLC-
 /plugin install prism-design@sdlc-internal
 ```
 

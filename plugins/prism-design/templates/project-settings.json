@@ -2,8 +2,8 @@
   "extraKnownMarketplaces": {
     "sdlc-internal": {
       "source": {
-        "source": "git",
-        "url": "https://gitlab.example.com/<group>/sdlc-marketplace.git",
+        "source": "github",
+        "repo": "nang881234/Workflow-SDLC-",
         "ref": "main"
       },
       "autoUpdate": true
